@@ -20,12 +20,7 @@ const { texts } = storeToRefs(useContentStore())
       <div v-html="texts['about.content']"></div>
       <p>
         <FontAwesomeIcon :icon="['fas', 'angles-right']" />
-        <a
-          href="/CV Nicolò Domanti 2023-06.pdf"
-          class="nd-cv-link"
-          target="_blank"
-          >{{ texts['about.resume_cta'] }}</a
-        >
+        <a href="/cv.pdf" class="nd-cv-link" target="_blank">{{ texts['about.resume_cta'] }}</a>
       </p>
     </AnimateAppear>
   </div>
